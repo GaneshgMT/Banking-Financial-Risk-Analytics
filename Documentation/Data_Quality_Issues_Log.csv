@@ -1,0 +1,666 @@
+﻿Issue_No,Sheet,Excel_Row,Column,Issue_Type,Original_Value,Value_In_Raw_File,Why_It_Matters
+1,Customer_Details,2,Employment_Type,Inconsistent label,Salaried,'SALARIED',One category is counted as several groups in pivots and Power BI.
+2,Customer_Details,3,Monthly_Income,Unusual value,94000,2500000,"Impossible or extreme values distort totals, averages and risk flags."
+3,Customer_Details,4,Age,Missing value,58,(blank),Blanks distort averages and totals and can break calculations.
+4,Customer_Details,4,City,Inconsistent label,Bengaluru,'bengaluru',One category is counted as several groups in pivots and Power BI.
+5,Customer_Details,10,City,Inconsistent label,Chennai,'chennai',One category is counted as several groups in pivots and Power BI.
+6,Customer_Details,22,Monthly_Income,Missing value,150000,(blank),Blanks distort averages and totals and can break calculations.
+7,Customer_Details,22,Employment_Type,Inconsistent label,Self-Employed,'SELF EMPLOYED',One category is counted as several groups in pivots and Power BI.
+8,Customer_Details,23,City,Missing value,Pune,(blank),Blanks distort averages and totals and can break calculations.
+9,Customer_Details,25,Employment_Type,Inconsistent label,Freelancer,'Free-lancer',One category is counted as several groups in pivots and Power BI.
+10,Customer_Details,28,Age,Missing value,26,(blank),Blanks distort averages and totals and can break calculations.
+11,Customer_Details,28,Monthly_Income,Unusual value,71500,0,"Impossible or extreme values distort totals, averages and risk flags."
+12,Customer_Details,37,Age,Missing value,59,(blank),Blanks distort averages and totals and can break calculations.
+13,Customer_Details,44,City,Inconsistent label,Delhi,'New Delhi',One category is counted as several groups in pivots and Power BI.
+14,Customer_Details,49,Monthly_Income,Missing value,148000,(blank),Blanks distort averages and totals and can break calculations.
+15,Customer_Details,50,Age,Missing value,34,(blank),Blanks distort averages and totals and can break calculations.
+16,Customer_Details,53,Monthly_Income,Missing value,126500,(blank),Blanks distort averages and totals and can break calculations.
+17,Customer_Details,56,Age,Missing value,29,(blank),Blanks distort averages and totals and can break calculations.
+18,Customer_Details,56,City,Missing value,Bengaluru,(blank),Blanks distort averages and totals and can break calculations.
+19,Customer_Details,57,City,Inconsistent label,Hyderabad,'hyderabad',One category is counted as several groups in pivots and Power BI.
+20,Customer_Details,60,Employment_Type,Inconsistent label,Self-Employed,'Self Employed',One category is counted as several groups in pivots and Power BI.
+21,Customer_Details,63,Employment_Type,Inconsistent label,Business Owner,'Business owner',One category is counted as several groups in pivots and Power BI.
+22,Customer_Details,67,Employment_Type,Inconsistent label,Self-Employed,'SELF EMPLOYED',One category is counted as several groups in pivots and Power BI.
+23,Customer_Details,68,City,Inconsistent label,Chennai,'CHENNAI',One category is counted as several groups in pivots and Power BI.
+24,Customer_Details,69,Employment_Type,Inconsistent label,Freelancer,'freelancer',One category is counted as several groups in pivots and Power BI.
+25,Customer_Details,72,Age,Missing value,37,(blank),Blanks distort averages and totals and can break calculations.
+26,Customer_Details,83,Employment_Type,Missing value,Business Owner,(blank),Blanks distort averages and totals and can break calculations.
+27,Customer_Details,86,Monthly_Income,Unusual value,53500,-15000,"Impossible or extreme values distort totals, averages and risk flags."
+28,Customer_Details,90,City,Inconsistent label,Mumbai,'MUMBAI',One category is counted as several groups in pivots and Power BI.
+29,Customer_Details,97,Employment_Type,Inconsistent label,Freelancer,'freelancer',One category is counted as several groups in pivots and Power BI.
+30,Customer_Details,98,City,Inconsistent label,Kolkata,'kolkata',One category is counted as several groups in pivots and Power BI.
+31,Customer_Details,100,Employment_Type,Inconsistent label,Business Owner,'Business owner',One category is counted as several groups in pivots and Power BI.
+32,Customer_Details,111,Age,Unusual value,56,-3,"Impossible or extreme values distort totals, averages and risk flags."
+33,Customer_Details,115,City,Inconsistent label,Chennai,'Madras',One category is counted as several groups in pivots and Power BI.
+34,Customer_Details,121,Employment_Type,Inconsistent label,Self-Employed,'Self Employed',One category is counted as several groups in pivots and Power BI.
+35,Customer_Details,126,City,Inconsistent label,Hyderabad,'hyderabad',One category is counted as several groups in pivots and Power BI.
+36,Customer_Details,128,Employment_Type,Missing value,Freelancer,(blank),Blanks distort averages and totals and can break calculations.
+37,Customer_Details,131,Employment_Type,Inconsistent label,Self-Employed,'Self Employed',One category is counted as several groups in pivots and Power BI.
+38,Customer_Details,133,Employment_Type,Inconsistent label,Self-Employed,'SELF EMPLOYED',One category is counted as several groups in pivots and Power BI.
+39,Customer_Details,134,Monthly_Income,Unusual value,138000,-15000,"Impossible or extreme values distort totals, averages and risk flags."
+40,Customer_Details,137,Employment_Type,Missing value,Business Owner,(blank),Blanks distort averages and totals and can break calculations.
+41,Customer_Details,139,Monthly_Income,Missing value,44000,(blank),Blanks distort averages and totals and can break calculations.
+42,Customer_Details,146,Monthly_Income,Unusual value,71000,9999999,"Impossible or extreme values distort totals, averages and risk flags."
+43,Customer_Details,148,Age,Unusual value,36,17,"Impossible or extreme values distort totals, averages and risk flags."
+44,Customer_Details,161,Monthly_Income,Missing value,209500,(blank),Blanks distort averages and totals and can break calculations.
+45,Customer_Details,172,Monthly_Income,Missing value,128000,(blank),Blanks distort averages and totals and can break calculations.
+46,Customer_Details,175,City,Inconsistent label,Hyderabad,'Hyderabad ',One category is counted as several groups in pivots and Power BI.
+47,Customer_Details,186,City,Missing value,Bengaluru,(blank),Blanks distort averages and totals and can break calculations.
+48,Customer_Details,201,Age,Unusual value,38,17,"Impossible or extreme values distort totals, averages and risk flags."
+49,Customer_Details,208,Monthly_Income,Missing value,50500,(blank),Blanks distort averages and totals and can break calculations.
+50,Customer_Details,209,City,Missing value,Ahmedabad,(blank),Blanks distort averages and totals and can break calculations.
+51,Customer_Details,212,Employment_Type,Inconsistent label,Business Owner,'Business owner',One category is counted as several groups in pivots and Power BI.
+52,Customer_Details,214,City,Inconsistent label,Delhi,'DELHI',One category is counted as several groups in pivots and Power BI.
+53,Customer_Details,217,Monthly_Income,Missing value,51500,(blank),Blanks distort averages and totals and can break calculations.
+54,Customer_Details,231,Monthly_Income,Unusual value,94500,0,"Impossible or extreme values distort totals, averages and risk flags."
+55,Customer_Details,233,Monthly_Income,Unusual value,24500,9999999,"Impossible or extreme values distort totals, averages and risk flags."
+56,Customer_Details,235,Age,Unusual value,54,17,"Impossible or extreme values distort totals, averages and risk flags."
+57,Customer_Details,242,City,Missing value,Bengaluru,(blank),Blanks distort averages and totals and can break calculations.
+58,Customer_Details,246,City,Missing value,Pune,(blank),Blanks distort averages and totals and can break calculations.
+59,Customer_Details,247,Monthly_Income,Unusual value,37000,9999999,"Impossible or extreme values distort totals, averages and risk flags."
+60,Customer_Details,248,City,Inconsistent label,Pune,'PUNE',One category is counted as several groups in pivots and Power BI.
+61,Customer_Details,259,Employment_Type,Inconsistent label,Business Owner,'Business owner',One category is counted as several groups in pivots and Power BI.
+62,Customer_Details,268,City,Inconsistent label,Delhi,'DELHI',One category is counted as several groups in pivots and Power BI.
+63,Customer_Details,273,Age,Unusual value,51,-3,"Impossible or extreme values distort totals, averages and risk flags."
+64,Customer_Details,275,City,Inconsistent label,Chennai,'CHENNAI',One category is counted as several groups in pivots and Power BI.
+65,Customer_Details,279,City,Missing value,Bengaluru,(blank),Blanks distort averages and totals and can break calculations.
+66,Customer_Details,289,Employment_Type,Missing value,Business Owner,(blank),Blanks distort averages and totals and can break calculations.
+67,Customer_Details,300,City,Inconsistent label,Pune,'pune',One category is counted as several groups in pivots and Power BI.
+68,Customer_Details,301,Employment_Type,Inconsistent label,Salaried,'salaried',One category is counted as several groups in pivots and Power BI.
+69,Customer_Details,303,Age,Missing value,45,(blank),Blanks distort averages and totals and can break calculations.
+70,Customer_Details,303,Employment_Type,Inconsistent label,Business Owner,'BusinessOwner',One category is counted as several groups in pivots and Power BI.
+71,Customer_Details,304,Employment_Type,Missing value,Business Owner,(blank),Blanks distort averages and totals and can break calculations.
+72,Customer_Details,309,Employment_Type,Inconsistent label,Business Owner,'BusinessOwner',One category is counted as several groups in pivots and Power BI.
+73,Customer_Details,331,City,Inconsistent label,Chennai,'CHENNAI',One category is counted as several groups in pivots and Power BI.
+74,Customer_Details,335,Employment_Type,Inconsistent label,Salaried,'salaried',One category is counted as several groups in pivots and Power BI.
+75,Customer_Details,338,Monthly_Income,Missing value,49500,(blank),Blanks distort averages and totals and can break calculations.
+76,Customer_Details,341,City,Inconsistent label,Hyderabad,'HYDERABAD',One category is counted as several groups in pivots and Power BI.
+77,Customer_Details,346,Age,Unusual value,53,17,"Impossible or extreme values distort totals, averages and risk flags."
+78,Customer_Details,348,Age,Unusual value,27,-3,"Impossible or extreme values distort totals, averages and risk flags."
+79,Customer_Details,350,Employment_Type,Inconsistent label,Self-Employed,'self-employed',One category is counted as several groups in pivots and Power BI.
+80,Customer_Details,357,City,Inconsistent label,Chennai,'Madras',One category is counted as several groups in pivots and Power BI.
+81,Customer_Details,357,Age,Unusual value,60,150,"Impossible or extreme values distort totals, averages and risk flags."
+82,Customer_Details,358,City,Inconsistent label,Pune,'pune',One category is counted as several groups in pivots and Power BI.
+83,Customer_Details,360,Employment_Type,Inconsistent label,Freelancer,'freelancer',One category is counted as several groups in pivots and Power BI.
+84,Customer_Details,367,City,Inconsistent label,Chennai,'chennai',One category is counted as several groups in pivots and Power BI.
+85,Customer_Details,371,City,Inconsistent label,Pune,'PUNE',One category is counted as several groups in pivots and Power BI.
+86,Customer_Details,371,Employment_Type,Inconsistent label,Self-Employed,'SELF EMPLOYED',One category is counted as several groups in pivots and Power BI.
+87,Customer_Details,381,Monthly_Income,Missing value,144500,(blank),Blanks distort averages and totals and can break calculations.
+88,Customer_Details,381,Employment_Type,Inconsistent label,Self-Employed,'self-employed',One category is counted as several groups in pivots and Power BI.
+89,Customer_Details,382,City,Inconsistent label,Ahmedabad,'ahmedabad',One category is counted as several groups in pivots and Power BI.
+90,Customer_Details,386,City,Inconsistent label,Chennai,'Madras',One category is counted as several groups in pivots and Power BI.
+91,Customer_Details,387,Monthly_Income,Missing value,76500,(blank),Blanks distort averages and totals and can break calculations.
+92,Customer_Details,388,Employment_Type,Inconsistent label,Self-Employed,'self-employed',One category is counted as several groups in pivots and Power BI.
+93,Customer_Details,389,Employment_Type,Inconsistent label,Business Owner,'Business owner',One category is counted as several groups in pivots and Power BI.
+94,Customer_Details,408,Employment_Type,Missing value,Freelancer,(blank),Blanks distort averages and totals and can break calculations.
+95,Customer_Details,416,City,Missing value,Bengaluru,(blank),Blanks distort averages and totals and can break calculations.
+96,Customer_Details,424,Employment_Type,Inconsistent label,Business Owner,'BusinessOwner',One category is counted as several groups in pivots and Power BI.
+97,Customer_Details,425,City,Inconsistent label,Ahmedabad,'AHMEDABAD',One category is counted as several groups in pivots and Power BI.
+98,Customer_Details,430,City,Inconsistent label,Mumbai,'Bombay',One category is counted as several groups in pivots and Power BI.
+99,Customer_Details,451,Monthly_Income,Missing value,54000,(blank),Blanks distort averages and totals and can break calculations.
+100,Customer_Details,452,City,Inconsistent label,Pune,'PUNE',One category is counted as several groups in pivots and Power BI.
+101,Customer_Details,453,City,Inconsistent label,Bengaluru,'bengaluru',One category is counted as several groups in pivots and Power BI.
+102,Customer_Details,458,Age,Missing value,53,(blank),Blanks distort averages and totals and can break calculations.
+103,Customer_Details,458,City,Inconsistent label,Mumbai,'MUMBAI',One category is counted as several groups in pivots and Power BI.
+104,Customer_Details,460,Monthly_Income,Missing value,48500,(blank),Blanks distort averages and totals and can break calculations.
+105,Customer_Details,460,Employment_Type,Missing value,Business Owner,(blank),Blanks distort averages and totals and can break calculations.
+106,Customer_Details,472,Monthly_Income,Missing value,114500,(blank),Blanks distort averages and totals and can break calculations.
+107,Customer_Details,478,Monthly_Income,Missing value,79500,(blank),Blanks distort averages and totals and can break calculations.
+108,Customer_Details,480,City,Inconsistent label,Kolkata,'KOLKATA',One category is counted as several groups in pivots and Power BI.
+109,Customer_Details,483,Employment_Type,Missing value,Self-Employed,(blank),Blanks distort averages and totals and can break calculations.
+110,Customer_Details,485,Age,Missing value,60,(blank),Blanks distort averages and totals and can break calculations.
+111,Customer_Details,487,Age,Missing value,30,(blank),Blanks distort averages and totals and can break calculations.
+112,Customer_Details,500,City,Inconsistent label,Kolkata,'KOLKATA',One category is counted as several groups in pivots and Power BI.
+113,Customer_Details,502,Customer_ID,Duplicate customer record,Copy of Excel row 286 with a different Monthly_Income,CUST0285,Duplicate IDs inflate customer counts and double-count loans in joins.
+114,Customer_Details,503,Customer_ID,Duplicate customer record,Copy of Excel row 410 with a different Monthly_Income,CUST0409,Duplicate IDs inflate customer counts and double-count loans in joins.
+115,Customer_Details,504,Customer_ID,Duplicate customer record,Exact copy of Excel row 49,CUST0048,Duplicate IDs inflate customer counts and double-count loans in joins.
+116,Customer_Details,505,Customer_ID,Duplicate customer record,Exact copy of Excel row 383,CUST0382,Duplicate IDs inflate customer counts and double-count loans in joins.
+117,Customer_Details,506,Customer_ID,Duplicate customer record,Exact copy of Excel row 448,CUST0447,Duplicate IDs inflate customer counts and double-count loans in joins.
+118,Customer_Details,507,Customer_ID,Duplicate customer record,Exact copy of Excel row 253,CUST0252,Duplicate IDs inflate customer counts and double-count loans in joins.
+119,Customer_Details,508,Customer_ID,Duplicate customer record,Exact copy of Excel row 373,CUST0372,Duplicate IDs inflate customer counts and double-count loans in joins.
+120,Customer_Details,509,Customer_ID,Duplicate customer record,Exact copy of Excel row 322,CUST0321,Duplicate IDs inflate customer counts and double-count loans in joins.
+121,Customer_Details,510,Customer_ID,Duplicate customer record,Exact copy of Excel row 424,CUST0423,Duplicate IDs inflate customer counts and double-count loans in joins.
+122,Customer_Details,511,Customer_ID,Duplicate customer record,Exact copy of Excel row 244,CUST0243,Duplicate IDs inflate customer counts and double-count loans in joins.
+123,Loan_Applications,3,Application_Date,Inconsistent date format,2023-07-03,2023/07/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+124,Loan_Applications,5,Application_Date,Inconsistent date format,2023-09-02,02/09/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+125,Loan_Applications,9,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+126,Loan_Applications,16,Interest_Rate,Missing value,8.37,(blank),Blanks distort averages and totals and can break calculations.
+127,Loan_Applications,19,Application_Date,Inconsistent date format,2022-04-05,05/04/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+128,Loan_Applications,22,Application_Date,Inconsistent date format,2023-05-28,28/05/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+129,Loan_Applications,23,Loan_Status,Inconsistent label,Rejected,'rejected',One category is counted as several groups in pivots and Power BI.
+130,Loan_Applications,29,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+131,Loan_Applications,34,Loan_Status,Inconsistent label,Approved,'APPROVED',One category is counted as several groups in pivots and Power BI.
+132,Loan_Applications,48,Application_Date,Inconsistent date format,2025-07-09,09-Jul-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+133,Loan_Applications,48,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+134,Loan_Applications,57,Loan_Tenure_Months,Unusual value,36,0,"Impossible or extreme values distort totals, averages and risk flags."
+135,Loan_Applications,64,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+136,Loan_Applications,66,Application_Date,Inconsistent date format,2023-10-14,14/10/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+137,Loan_Applications,66,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+138,Loan_Applications,68,EMI_Amount,Missing value,11076.44,(blank),Blanks distort averages and totals and can break calculations.
+139,Loan_Applications,96,Interest_Rate,Unusual value,14.75,0,"Impossible or extreme values distort totals, averages and risk flags."
+140,Loan_Applications,100,Application_Date,Inconsistent date format,2025-08-02,02/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+141,Loan_Applications,101,Loan_Status,Inconsistent label,Pending,'pending',One category is counted as several groups in pivots and Power BI.
+142,Loan_Applications,103,Application_Date,Inconsistent date format,2022-01-03,2022/01/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+143,Loan_Applications,111,Application_Date,Inconsistent date format,2025-01-30,30/01/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+144,Loan_Applications,113,Application_Date,Inconsistent date format,2023-08-21,21-Aug-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+145,Loan_Applications,114,Application_Date,Inconsistent date format,2024-09-28,2024/09/28,"Text dates are not real dates, so sorting, trends and overdue days fail."
+146,Loan_Applications,122,Loan_Status,Inconsistent label,Approved,'APPROVED',One category is counted as several groups in pivots and Power BI.
+147,Loan_Applications,137,Loan_Status,Inconsistent label,Approved,'APPROVED',One category is counted as several groups in pivots and Power BI.
+148,Loan_Applications,138,Application_Date,Inconsistent date format,2024-10-31,2024/10/31,"Text dates are not real dates, so sorting, trends and overdue days fail."
+149,Loan_Applications,139,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+150,Loan_Applications,140,Customer_ID,Orphan Customer_ID,CUST0090,CUST9001,"The loan cannot link to a customer, so it drops out of customer analysis."
+151,Loan_Applications,146,Interest_Rate,Missing value,7.91,(blank),Blanks distort averages and totals and can break calculations.
+152,Loan_Applications,150,Application_Date,Inconsistent date format,2024-04-07,07-Apr-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+153,Loan_Applications,154,Application_Date,Inconsistent date format,2023-01-06,2023/01/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+154,Loan_Applications,159,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+155,Loan_Applications,162,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+156,Loan_Applications,164,Loan_Status,Inconsistent label,Approved,'APPROVED',One category is counted as several groups in pivots and Power BI.
+157,Loan_Applications,166,Application_Date,Inconsistent date format,2023-12-07,07/12/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+158,Loan_Applications,170,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+159,Loan_Applications,177,Loan_Status,Inconsistent label,Rejected,'REJECTED',One category is counted as several groups in pivots and Power BI.
+160,Loan_Applications,178,Loan_Status,Inconsistent label,Pending,'pending',One category is counted as several groups in pivots and Power BI.
+161,Loan_Applications,183,Interest_Rate,Missing value,15.34,(blank),Blanks distort averages and totals and can break calculations.
+162,Loan_Applications,185,Loan_Status,Inconsistent label,Pending,'PENDING',One category is counted as several groups in pivots and Power BI.
+163,Loan_Applications,189,Application_Date,Inconsistent date format,2024-09-16,16-Sep-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+164,Loan_Applications,193,Application_Date,Inconsistent date format,2022-11-01,01/11/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+165,Loan_Applications,199,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+166,Loan_Applications,200,Application_Date,Inconsistent date format,2023-11-30,30/11/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+167,Loan_Applications,202,Application_Date,Inconsistent date format,2025-09-11,11/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+168,Loan_Applications,202,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+169,Loan_Applications,204,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+170,Loan_Applications,206,Application_Date,Inconsistent date format,2022-04-06,2022/04/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+171,Loan_Applications,207,Application_Date,Missing value,2024-07-25,(blank),Blanks distort averages and totals and can break calculations.
+172,Loan_Applications,211,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+173,Loan_Applications,216,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+174,Loan_Applications,221,Loan_Amount,Unusual value,5313000,-500000,"Impossible or extreme values distort totals, averages and risk flags."
+175,Loan_Applications,227,Application_Date,Inconsistent date format,2023-07-26,26-Jul-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+176,Loan_Applications,228,Application_Date,Inconsistent date format,2024-08-13,2024/08/13,"Text dates are not real dates, so sorting, trends and overdue days fail."
+177,Loan_Applications,231,EMI_Amount,Missing value,22902.93,(blank),Blanks distort averages and totals and can break calculations.
+178,Loan_Applications,233,Loan_Status,Inconsistent label,Pending,'Pendng',One category is counted as several groups in pivots and Power BI.
+179,Loan_Applications,237,Loan_Tenure_Months,Unusual value,60,999,"Impossible or extreme values distort totals, averages and risk flags."
+180,Loan_Applications,241,Loan_Status,Inconsistent label,Rejected,'REJECTED',One category is counted as several groups in pivots and Power BI.
+181,Loan_Applications,243,Application_Date,Inconsistent date format,2023-04-12,12/04/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+182,Loan_Applications,249,Application_Date,Inconsistent date format,2022-01-23,2022/01/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+183,Loan_Applications,250,Application_Date,Inconsistent date format,2024-03-18,18/03/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+184,Loan_Applications,253,Application_Date,Inconsistent date format,2022-04-22,2022/04/22,"Text dates are not real dates, so sorting, trends and overdue days fail."
+185,Loan_Applications,260,Application_Date,Inconsistent date format,2024-09-24,2024/09/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+186,Loan_Applications,261,Application_Date,Inconsistent date format,2025-01-08,08/01/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+187,Loan_Applications,263,Application_Date,Inconsistent date format,2022-03-17,2022/03/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+188,Loan_Applications,268,Loan_Amount,Unusual value,1157000,99999999,"Impossible or extreme values distort totals, averages and risk flags."
+189,Loan_Applications,277,Application_Date,Inconsistent date format,2025-04-24,2025/04/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+190,Loan_Applications,278,Application_Date,Missing value,2025-04-28,(blank),Blanks distort averages and totals and can break calculations.
+191,Loan_Applications,282,Application_Date,Inconsistent date format,2025-05-15,15-May-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+192,Loan_Applications,283,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+193,Loan_Applications,284,Application_Date,Missing value,2023-04-16,(blank),Blanks distort averages and totals and can break calculations.
+194,Loan_Applications,287,Loan_Amount,Unusual value,854000,1,"Impossible or extreme values distort totals, averages and risk flags."
+195,Loan_Applications,288,Interest_Rate,Missing value,9.69,(blank),Blanks distort averages and totals and can break calculations.
+196,Loan_Applications,292,Interest_Rate,Missing value,7.02,(blank),Blanks distort averages and totals and can break calculations.
+197,Loan_Applications,294,Application_Date,Inconsistent date format,2024-05-17,17-May-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+198,Loan_Applications,304,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+199,Loan_Applications,308,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+200,Loan_Applications,312,EMI_Amount,Missing value,24124.25,(blank),Blanks distort averages and totals and can break calculations.
+201,Loan_Applications,318,Application_Date,Inconsistent date format,2023-02-20,2023/02/20,"Text dates are not real dates, so sorting, trends and overdue days fail."
+202,Loan_Applications,322,Application_Date,Inconsistent date format,2025-03-27,27/03/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+203,Loan_Applications,325,Loan_Amount,Unusual value,58000,99999999,"Impossible or extreme values distort totals, averages and risk flags."
+204,Loan_Applications,337,Application_Date,Inconsistent date format,2024-02-20,2024/02/20,"Text dates are not real dates, so sorting, trends and overdue days fail."
+205,Loan_Applications,340,Application_Date,Inconsistent date format,2025-08-13,13/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+206,Loan_Applications,346,Application_Date,Inconsistent date format,2025-07-07,07-Jul-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+207,Loan_Applications,349,Application_Date,Inconsistent date format,2025-07-16,16/07/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+208,Loan_Applications,354,Application_Date,Inconsistent date format,2025-01-27,2025/01/27,"Text dates are not real dates, so sorting, trends and overdue days fail."
+209,Loan_Applications,358,EMI_Amount,Missing value,24271.78,(blank),Blanks distort averages and totals and can break calculations.
+210,Loan_Applications,370,Application_Date,Inconsistent date format,2022-09-03,03-Sep-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+211,Loan_Applications,377,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+212,Loan_Applications,384,Application_Date,Inconsistent date format,2023-01-28,28/01/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+213,Loan_Applications,389,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+214,Loan_Applications,391,Interest_Rate,Unusual value,13.42,-2,"Impossible or extreme values distort totals, averages and risk flags."
+215,Loan_Applications,394,Application_Date,Inconsistent date format,2023-12-23,23/12/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+216,Loan_Applications,398,Application_Date,Inconsistent date format,2023-09-11,11/09/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+217,Loan_Applications,401,Application_Date,Missing value,2023-04-23,(blank),Blanks distort averages and totals and can break calculations.
+218,Loan_Applications,417,Application_Date,Inconsistent date format,2022-10-30,2022/10/30,"Text dates are not real dates, so sorting, trends and overdue days fail."
+219,Loan_Applications,419,Application_Date,Inconsistent date format,2025-01-24,2025/01/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+220,Loan_Applications,435,Application_Date,Inconsistent date format,2022-08-31,31-Aug-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+221,Loan_Applications,438,Interest_Rate,Missing value,14.57,(blank),Blanks distort averages and totals and can break calculations.
+222,Loan_Applications,441,Application_Date,Inconsistent date format,2022-12-02,02-Dec-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+223,Loan_Applications,444,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+224,Loan_Applications,454,Application_Date,Inconsistent date format,2022-08-22,22/08/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+225,Loan_Applications,462,EMI_Amount,Missing value,18269.02,(blank),Blanks distort averages and totals and can break calculations.
+226,Loan_Applications,462,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+227,Loan_Applications,467,EMI_Amount,Missing value,25094.56,(blank),Blanks distort averages and totals and can break calculations.
+228,Loan_Applications,473,Loan_Status,Inconsistent label,Rejected,'Reject',One category is counted as several groups in pivots and Power BI.
+229,Loan_Applications,484,Interest_Rate,Unusual value,14.69,-2,"Impossible or extreme values distort totals, averages and risk flags."
+230,Loan_Applications,486,Interest_Rate,Missing value,9.21,(blank),Blanks distort averages and totals and can break calculations.
+231,Loan_Applications,487,Loan_Status,Inconsistent label,Pending,'PENDING',One category is counted as several groups in pivots and Power BI.
+232,Loan_Applications,488,Application_Date,Inconsistent date format,2023-09-28,28-Sep-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+233,Loan_Applications,489,Application_Date,Inconsistent date format,2025-10-17,2025/10/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+234,Loan_Applications,490,Application_Date,Missing value,2022-08-26,(blank),Blanks distort averages and totals and can break calculations.
+235,Loan_Applications,498,Application_Date,Inconsistent date format,2022-06-26,26-Jun-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+236,Loan_Applications,499,Application_Date,Inconsistent date format,2025-06-16,2025/06/16,"Text dates are not real dates, so sorting, trends and overdue days fail."
+237,Loan_Applications,504,Application_Date,Inconsistent date format,2024-07-17,17/07/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+238,Loan_Applications,511,Application_Date,Inconsistent date format,2022-07-19,19-Jul-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+239,Loan_Applications,515,Application_Date,Inconsistent date format,2025-03-29,29/03/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+240,Loan_Applications,528,Application_Date,Inconsistent date format,2025-12-14,14/12/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+241,Loan_Applications,535,Application_Date,Inconsistent date format,2025-07-12,12/07/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+242,Loan_Applications,541,Application_Date,Inconsistent date format,2024-04-25,25/04/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+243,Loan_Applications,544,Interest_Rate,Missing value,14.48,(blank),Blanks distort averages and totals and can break calculations.
+244,Loan_Applications,548,Application_Date,Inconsistent date format,2023-06-07,07-Jun-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+245,Loan_Applications,548,Loan_Tenure_Months,Unusual value,24,999,"Impossible or extreme values distort totals, averages and risk flags."
+246,Loan_Applications,549,Application_Date,Inconsistent date format,2023-02-04,2023/02/04,"Text dates are not real dates, so sorting, trends and overdue days fail."
+247,Loan_Applications,552,Application_Date,Inconsistent date format,2022-04-27,27-Apr-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+248,Loan_Applications,558,Interest_Rate,Unusual value,11.07,0,"Impossible or extreme values distort totals, averages and risk flags."
+249,Loan_Applications,571,Application_Date,Inconsistent date format,2022-02-03,03/02/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+250,Loan_Applications,571,Loan_Status,Inconsistent label,Approved,'APPROVED',One category is counted as several groups in pivots and Power BI.
+251,Loan_Applications,574,Application_Date,Inconsistent date format,2025-09-01,01/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+252,Loan_Applications,576,Application_Date,Inconsistent date format,2024-07-23,23/07/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+253,Loan_Applications,584,Application_Date,Inconsistent date format,2022-10-21,21-Oct-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+254,Loan_Applications,585,Application_Date,Inconsistent date format,2025-11-17,17/11/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+255,Loan_Applications,587,Application_Date,Inconsistent date format,2025-06-21,21-Jun-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+256,Loan_Applications,587,Loan_Status,Inconsistent label,Approved,'APPROVED',One category is counted as several groups in pivots and Power BI.
+257,Loan_Applications,588,Application_Date,Inconsistent date format,2025-09-12,2025/09/12,"Text dates are not real dates, so sorting, trends and overdue days fail."
+258,Loan_Applications,595,Application_Date,Inconsistent date format,2022-05-31,2022/05/31,"Text dates are not real dates, so sorting, trends and overdue days fail."
+259,Loan_Applications,596,Customer_ID,Orphan Customer_ID,CUST0378,CUST9003,"The loan cannot link to a customer, so it drops out of customer analysis."
+260,Loan_Applications,602,EMI_Amount,Missing value,13533.9,(blank),Blanks distort averages and totals and can break calculations.
+261,Loan_Applications,607,Application_Date,Inconsistent date format,2025-10-02,02/10/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+262,Loan_Applications,622,Loan_Amount,Unusual value,4474000,-500000,"Impossible or extreme values distort totals, averages and risk flags."
+263,Loan_Applications,623,Application_Date,Inconsistent date format,2023-12-12,12-Dec-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+264,Loan_Applications,635,Application_Date,Inconsistent date format,2024-08-28,28-Aug-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+265,Loan_Applications,635,Loan_Status,Inconsistent label,Pending,'Pendng',One category is counted as several groups in pivots and Power BI.
+266,Loan_Applications,644,Loan_Status,Inconsistent label,Rejected,'Reject',One category is counted as several groups in pivots and Power BI.
+267,Loan_Applications,646,Application_Date,Inconsistent date format,2024-12-11,2024/12/11,"Text dates are not real dates, so sorting, trends and overdue days fail."
+268,Loan_Applications,649,Application_Date,Inconsistent date format,2024-10-01,01/10/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+269,Loan_Applications,650,Application_Date,Inconsistent date format,2024-08-07,2024/08/07,"Text dates are not real dates, so sorting, trends and overdue days fail."
+270,Loan_Applications,661,EMI_Amount,Missing value,4712.74,(blank),Blanks distort averages and totals and can break calculations.
+271,Loan_Applications,664,Application_Date,Inconsistent date format,2022-08-27,27-Aug-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+272,Loan_Applications,667,Application_Date,Inconsistent date format,2025-11-10,2025/11/10,"Text dates are not real dates, so sorting, trends and overdue days fail."
+273,Loan_Applications,667,Customer_ID,Orphan Customer_ID,CUST0254,CUST9001,"The loan cannot link to a customer, so it drops out of customer analysis."
+274,Loan_Applications,679,Loan_Status,Inconsistent label,Approved,'Approve',One category is counted as several groups in pivots and Power BI.
+275,Loan_Applications,681,Application_Date,Inconsistent date format,2023-01-22,2023/01/22,"Text dates are not real dates, so sorting, trends and overdue days fail."
+276,Loan_Applications,685,Loan_Status,Inconsistent label,Approved,'approved',One category is counted as several groups in pivots and Power BI.
+277,Loan_Applications,691,Application_Date,Inconsistent date format,2025-09-15,15-Sep-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+278,Loan_Applications,692,Application_Date,Inconsistent date format,2024-10-16,16/10/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+279,Repayment_History,13,Due_Date,Inconsistent date format,2025-01-05,05/01/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+280,Repayment_History,14,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+281,Repayment_History,15,Payment_Date,Inconsistent date format,2025-08-05,05/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+282,Repayment_History,41,Payment_Date,Inconsistent date format,2025-05-21,21-May-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+283,Repayment_History,49,Due_Date,Inconsistent date format,2024-01-28,2024/01/28,"Text dates are not real dates, so sorting, trends and overdue days fail."
+284,Repayment_History,50,Payment_Date,Inconsistent date format,2024-07-28,28-Jul-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+285,Repayment_History,62,Payment_Date,Inconsistent date format,2023-05-23,2023/05/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+286,Repayment_History,70,Amount_Paid,Unusual value,0.0,20745.52,"Impossible or extreme values distort totals, averages and risk flags."
+287,Repayment_History,73,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+288,Repayment_History,84,Payment_Date,Inconsistent date format,2025-09-14,14-Sep-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+289,Repayment_History,99,Payment_Date,Inconsistent date format,2025-12-16,16/12/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+290,Repayment_History,101,Due_Date,Inconsistent date format,2025-10-03,03-Oct-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+291,Repayment_History,107,Due_Date,Inconsistent date format,2023-11-18,18-Nov-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+292,Repayment_History,109,Due_Date,Inconsistent date format,2024-03-18,18-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+293,Repayment_History,113,Due_Date,Inconsistent date format,2025-03-18,2025/03/18,"Text dates are not real dates, so sorting, trends and overdue days fail."
+294,Repayment_History,122,Payment_Date,Inconsistent date format,2025-07-06,2025/07/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+295,Repayment_History,124,Due_Date,Inconsistent date format,2025-10-04,2025/10/04,"Text dates are not real dates, so sorting, trends and overdue days fail."
+296,Repayment_History,124,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+297,Repayment_History,126,Due_Date,Inconsistent date format,2022-11-23,23/11/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+298,Repayment_History,127,Payment_Status,Inconsistent label,Overdue,'overdue',One category is counted as several groups in pivots and Power BI.
+299,Repayment_History,135,Payment_Date,Inconsistent date format,2025-04-24,2025/04/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+300,Repayment_History,137,Due_Date,Inconsistent date format,2025-07-23,23/07/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+301,Repayment_History,160,Payment_Date,Inconsistent date format,2023-05-10,10/05/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+302,Repayment_History,163,Due_Date,Inconsistent date format,2024-02-08,08-Feb-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+303,Repayment_History,167,Due_Date,Inconsistent date format,2025-08-08,08-Aug-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+304,Repayment_History,167,Payment_Date,Inconsistent date format,2025-08-10,2025/08/10,"Text dates are not real dates, so sorting, trends and overdue days fail."
+305,Repayment_History,173,Due_Date,Inconsistent date format,2025-08-25,2025/08/25,"Text dates are not real dates, so sorting, trends and overdue days fail."
+306,Repayment_History,175,Due_Date,Inconsistent date format,2024-08-01,01/08/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+307,Repayment_History,180,Payment_Date,Inconsistent date format,2022-09-14,14/09/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+308,Repayment_History,182,Due_Date,Inconsistent date format,2023-09-26,26/09/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+309,Repayment_History,192,Payment_Date,Inconsistent date format,2025-06-17,17-Jun-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+310,Repayment_History,196,Payment_Date,Inconsistent date format,2024-06-13,2024/06/13,"Text dates are not real dates, so sorting, trends and overdue days fail."
+311,Repayment_History,202,Due_Date,Inconsistent date format,2025-10-09,2025/10/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+312,Repayment_History,213,Payment_Date,Inconsistent date format,2025-06-03,03/06/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+313,Repayment_History,219,Due_Date,Inconsistent date format,2024-02-14,14/02/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+314,Repayment_History,222,Payment_Date,Inconsistent date format,2024-10-13,13-Oct-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+315,Repayment_History,233,Payment_Date,Missing value,2024-03-10,(blank),Blanks distort averages and totals and can break calculations.
+316,Repayment_History,236,Due_Date,Inconsistent date format,2025-01-12,2025/01/12,"Text dates are not real dates, so sorting, trends and overdue days fail."
+317,Repayment_History,254,Payment_Date,Inconsistent date format,2024-11-17,2024/11/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+318,Repayment_History,266,Payment_Date,Inconsistent date format,2023-01-05,05-Jan-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+319,Repayment_History,294,Due_Date,Inconsistent date format,2025-09-23,2025/09/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+320,Repayment_History,300,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+321,Repayment_History,315,Due_Date,Inconsistent date format,2025-05-20,20-May-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+322,Repayment_History,323,Payment_Date,Inconsistent date format,2024-04-14,2024/04/14,"Text dates are not real dates, so sorting, trends and overdue days fail."
+323,Repayment_History,330,Due_Date,Inconsistent date format,2025-04-05,2025/04/05,"Text dates are not real dates, so sorting, trends and overdue days fail."
+324,Repayment_History,334,Due_Date,Inconsistent date format,2023-08-25,2023/08/25,"Text dates are not real dates, so sorting, trends and overdue days fail."
+325,Repayment_History,338,Payment_Date,Inconsistent date format,2024-05-08,08-May-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+326,Repayment_History,339,Payment_Date,Missing value,2024-10-24,(blank),Blanks distort averages and totals and can break calculations.
+327,Repayment_History,340,Due_Date,Inconsistent date format,2025-09-25,2025/09/25,"Text dates are not real dates, so sorting, trends and overdue days fail."
+328,Repayment_History,344,Amount_Paid,Missing value,59471.65,(blank),Blanks distort averages and totals and can break calculations.
+329,Repayment_History,344,Due_Date,Inconsistent date format,2023-04-30,2023/04/30,"Text dates are not real dates, so sorting, trends and overdue days fail."
+330,Repayment_History,350,Due_Date,Inconsistent date format,2022-10-29,29-Oct-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+331,Repayment_History,352,Payment_Date,Inconsistent date format,2023-03-17,2023/03/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+332,Repayment_History,354,Payment_Date,Inconsistent date format,2024-05-11,2024/05/11,"Text dates are not real dates, so sorting, trends and overdue days fail."
+333,Repayment_History,365,Due_Date,Inconsistent date format,2024-06-01,01-Jun-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+334,Repayment_History,368,Due_Date,Inconsistent date format,2025-03-01,2025/03/01,"Text dates are not real dates, so sorting, trends and overdue days fail."
+335,Repayment_History,384,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+336,Repayment_History,385,Due_Date,Inconsistent date format,2022-05-03,03/05/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+337,Repayment_History,390,Payment_Date,Inconsistent date format,2024-03-26,26-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+338,Repayment_History,404,Due_Date,Inconsistent date format,2024-03-21,2024/03/21,"Text dates are not real dates, so sorting, trends and overdue days fail."
+339,Repayment_History,411,Payment_Date,Inconsistent date format,2025-04-25,25-Apr-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+340,Repayment_History,418,Payment_Date,Inconsistent date format,2023-12-09,09-Dec-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+341,Repayment_History,424,Payment_Date,Inconsistent date format,2024-12-04,04/12/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+342,Repayment_History,428,Payment_Date,Inconsistent date format,2025-05-09,2025/05/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+343,Repayment_History,438,Payment_Date,Inconsistent date format,2025-03-17,2025/03/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+344,Repayment_History,441,Payment_Date,Inconsistent date format,2025-09-01,01-Sep-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+345,Repayment_History,445,Payment_Date,Inconsistent date format,2025-08-16,16/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+346,Repayment_History,473,Due_Date,Inconsistent date format,2024-02-12,12-Feb-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+347,Repayment_History,475,Payment_Date,Inconsistent date format,2024-07-22,22/07/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+348,Repayment_History,484,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+349,Repayment_History,494,Payment_Date,Inconsistent date format,2023-05-31,2023/05/31,"Text dates are not real dates, so sorting, trends and overdue days fail."
+350,Repayment_History,502,Payment_Date,Inconsistent date format,2025-02-05,2025/02/05,"Text dates are not real dates, so sorting, trends and overdue days fail."
+351,Repayment_History,505,Due_Date,Inconsistent date format,2025-12-01,01-Dec-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+352,Repayment_History,516,Payment_Date,Inconsistent date format,2025-01-21,21/01/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+353,Repayment_History,534,Amount_Due,Unusual value,17257.38,-5000,"Impossible or extreme values distort totals, averages and risk flags."
+354,Repayment_History,540,Payment_Date,Inconsistent date format,2025-03-16,16/03/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+355,Repayment_History,555,Payment_Date,Inconsistent date format,2025-09-22,22/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+356,Repayment_History,559,Due_Date,Inconsistent date format,2024-12-21,21/12/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+357,Repayment_History,565,Payment_Date,Inconsistent date format,2023-10-29,29-Oct-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+358,Repayment_History,569,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+359,Repayment_History,570,Payment_Date,Inconsistent date format,2025-12-02,02-Dec-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+360,Repayment_History,572,Payment_Date,Inconsistent date format,2024-07-30,30-Jul-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+361,Repayment_History,574,Due_Date,Inconsistent date format,2024-11-26,26-Nov-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+362,Repayment_History,581,Payment_Date,Missing value,2023-02-14,(blank),Blanks distort averages and totals and can break calculations.
+363,Repayment_History,585,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+364,Repayment_History,590,Payment_Date,Inconsistent date format,2025-02-12,12/02/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+365,Repayment_History,595,Payment_Date,Inconsistent date format,2022-08-28,28-Aug-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+366,Repayment_History,601,Payment_Date,Inconsistent date format,2023-06-28,28/06/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+367,Repayment_History,602,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+368,Repayment_History,605,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+369,Repayment_History,607,Due_Date,Inconsistent date format,2024-08-30,2024/08/30,"Text dates are not real dates, so sorting, trends and overdue days fail."
+370,Repayment_History,613,Due_Date,Inconsistent date format,2024-07-25,2024/07/25,"Text dates are not real dates, so sorting, trends and overdue days fail."
+371,Repayment_History,615,Due_Date,Inconsistent date format,2024-11-25,25/11/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+372,Repayment_History,616,Due_Date,Inconsistent date format,2024-12-25,25/12/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+373,Repayment_History,617,Payment_Date,Inconsistent date format,2025-01-29,29-Jan-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+374,Repayment_History,618,Due_Date,Inconsistent date format,2025-02-25,25-Feb-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+375,Repayment_History,620,Payment_Date,Inconsistent date format,2025-10-24,2025/10/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+376,Repayment_History,636,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+377,Repayment_History,640,Payment_Date,Inconsistent date format,2023-10-20,20-Oct-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+378,Repayment_History,651,Payment_Date,Inconsistent date format,2023-04-25,25-Apr-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+379,Repayment_History,654,Due_Date,Inconsistent date format,2023-09-26,26/09/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+380,Repayment_History,676,Due_Date,Inconsistent date format,2023-12-03,03/12/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+381,Repayment_History,677,Due_Date,Inconsistent date format,2024-06-03,03/06/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+382,Repayment_History,678,Payment_Date,Inconsistent date format,2024-09-07,2024/09/07,"Text dates are not real dates, so sorting, trends and overdue days fail."
+383,Repayment_History,699,Due_Date,Inconsistent date format,2025-10-05,2025/10/05,"Text dates are not real dates, so sorting, trends and overdue days fail."
+384,Repayment_History,714,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+385,Repayment_History,721,Due_Date,Inconsistent date format,2025-11-19,19-Nov-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+386,Repayment_History,721,Payment_Date,Inconsistent date format,2025-11-20,2025/11/20,"Text dates are not real dates, so sorting, trends and overdue days fail."
+387,Repayment_History,732,Due_Date,Inconsistent date format,2023-07-30,30/07/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+388,Repayment_History,780,Payment_Date,Inconsistent date format,2025-06-09,2025/06/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+389,Repayment_History,781,Due_Date,Inconsistent date format,2025-10-10,2025/10/10,"Text dates are not real dates, so sorting, trends and overdue days fail."
+390,Repayment_History,842,Due_Date,Inconsistent date format,2025-11-08,08/11/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+391,Repayment_History,843,Payment_Date,Inconsistent date format,2023-11-17,17/11/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+392,Repayment_History,853,Due_Date,Inconsistent date format,2025-11-04,04/11/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+393,Repayment_History,880,Payment_Date,Inconsistent date format,2025-12-13,2025/12/13,"Text dates are not real dates, so sorting, trends and overdue days fail."
+394,Repayment_History,886,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+395,Repayment_History,888,Payment_Date,Inconsistent date format,2023-01-06,2023/01/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+396,Repayment_History,902,Payment_Date,Inconsistent date format,2023-01-22,2023/01/22,"Text dates are not real dates, so sorting, trends and overdue days fail."
+397,Repayment_History,904,Payment_Status,Inconsistent label,Partially Paid,'PARTIAL',One category is counted as several groups in pivots and Power BI.
+398,Repayment_History,905,Due_Date,Inconsistent date format,2023-11-19,19-Nov-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+399,Repayment_History,906,Payment_Date,Inconsistent date format,2024-09-19,19-Sep-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+400,Repayment_History,906,Amount_Paid,Unusual value,22697.74,47349.91,"Impossible or extreme values distort totals, averages and risk flags."
+401,Repayment_History,931,Payment_Date,Inconsistent date format,2023-04-24,24-Apr-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+402,Repayment_History,935,Due_Date,Inconsistent date format,2023-07-23,23/07/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+403,Repayment_History,936,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+404,Repayment_History,957,Payment_Date,Inconsistent date format,2024-05-19,19-May-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+405,Repayment_History,967,Due_Date,Inconsistent date format,2024-07-29,29/07/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+406,Repayment_History,983,Payment_Date,Inconsistent date format,2025-06-01,01-Jun-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+407,Repayment_History,986,Due_Date,Inconsistent date format,2024-04-09,09/04/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+408,Repayment_History,992,Payment_Date,Inconsistent date format,2025-08-07,2025/08/07,"Text dates are not real dates, so sorting, trends and overdue days fail."
+409,Repayment_History,998,Payment_Date,Inconsistent date format,2024-03-06,06-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+410,Repayment_History,1001,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+411,Repayment_History,1008,Due_Date,Inconsistent date format,2023-06-09,09-Jun-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+412,Repayment_History,1021,Payment_Date,Inconsistent date format,2024-07-03,2024/07/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+413,Repayment_History,1038,Payment_Date,Inconsistent date format,2024-12-09,2024/12/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+414,Repayment_History,1040,Payment_Date,Inconsistent date format,2025-11-07,2025/11/07,"Text dates are not real dates, so sorting, trends and overdue days fail."
+415,Repayment_History,1065,Payment_Date,Missing value,2025-12-18,(blank),Blanks distort averages and totals and can break calculations.
+416,Repayment_History,1065,Due_Date,Inconsistent date format,2025-12-20,2025/12/20,"Text dates are not real dates, so sorting, trends and overdue days fail."
+417,Repayment_History,1067,Payment_Date,Inconsistent date format,2025-02-09,2025/02/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+418,Repayment_History,1070,Due_Date,Inconsistent date format,2025-09-09,09/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+419,Repayment_History,1071,Due_Date,Inconsistent date format,2025-12-09,2025/12/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+420,Repayment_History,1072,Due_Date,Inconsistent date format,2025-09-11,11/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+421,Repayment_History,1091,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+422,Repayment_History,1096,Payment_Date,Inconsistent date format,2024-03-23,23-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+423,Repayment_History,1104,Payment_Date,Missing value,2025-06-24,(blank),Blanks distort averages and totals and can break calculations.
+424,Repayment_History,1105,Due_Date,Inconsistent date format,2025-08-23,2025/08/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+425,Repayment_History,1107,Payment_Date,Inconsistent date format,2022-04-13,13/04/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+426,Repayment_History,1108,Payment_Date,Missing value,2022-12-14,(blank),Blanks distort averages and totals and can break calculations.
+427,Repayment_History,1109,Amount_Paid,Unusual value,12409.7,35096.53,"Impossible or extreme values distort totals, averages and risk flags."
+428,Repayment_History,1112,Payment_Date,Inconsistent date format,2024-06-15,2024/06/15,"Text dates are not real dates, so sorting, trends and overdue days fail."
+429,Repayment_History,1127,Payment_Date,Inconsistent date format,2025-06-26,2025/06/26,"Text dates are not real dates, so sorting, trends and overdue days fail."
+430,Repayment_History,1128,Due_Date,Inconsistent date format,2025-07-28,2025/07/28,"Text dates are not real dates, so sorting, trends and overdue days fail."
+431,Repayment_History,1133,Due_Date,Inconsistent date format,2023-09-07,07/09/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+432,Repayment_History,1149,Amount_Paid,Unusual value,56798.87,165534.42,"Impossible or extreme values distort totals, averages and risk flags."
+433,Repayment_History,1168,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+434,Repayment_History,1176,Payment_Date,Inconsistent date format,2022-06-15,15-Jun-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+435,Repayment_History,1178,Due_Date,Inconsistent date format,2023-01-15,2023/01/15,"Text dates are not real dates, so sorting, trends and overdue days fail."
+436,Repayment_History,1185,Due_Date,Inconsistent date format,2024-04-15,15/04/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+437,Repayment_History,1189,Due_Date,Inconsistent date format,2025-02-15,2025/02/15,"Text dates are not real dates, so sorting, trends and overdue days fail."
+438,Repayment_History,1198,Due_Date,Inconsistent date format,2025-10-17,17-Oct-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+439,Repayment_History,1218,Payment_Date,Inconsistent date format,2025-09-05,05-Sep-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+440,Repayment_History,1265,Payment_Date,Inconsistent date format,2024-03-27,27-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+441,Repayment_History,1269,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+442,Repayment_History,1272,Due_Date,Inconsistent date format,2024-10-28,28-Oct-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+443,Repayment_History,1283,Due_Date,Inconsistent date format,2024-07-19,19-Jul-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+444,Repayment_History,1288,Due_Date,Inconsistent date format,2025-12-19,2025/12/19,"Text dates are not real dates, so sorting, trends and overdue days fail."
+445,Repayment_History,1303,Payment_Date,Inconsistent date format,2025-02-02,2025/02/02,"Text dates are not real dates, so sorting, trends and overdue days fail."
+446,Repayment_History,1317,Payment_Date,Inconsistent date format,2025-06-25,25-Jun-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+447,Repayment_History,1319,Due_Date,Inconsistent date format,2025-10-27,27-Oct-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+448,Repayment_History,1320,Due_Date,Inconsistent date format,2025-12-27,27-Dec-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+449,Repayment_History,1322,Due_Date,Inconsistent date format,2025-05-26,26/05/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+450,Repayment_History,1336,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+451,Repayment_History,1341,Payment_Date,Inconsistent date format,2025-11-06,2025/11/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+452,Repayment_History,1349,Payment_Date,Inconsistent date format,2024-12-06,2024/12/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+453,Repayment_History,1362,Due_Date,Inconsistent date format,2025-06-03,2025/06/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+454,Repayment_History,1385,Due_Date,Inconsistent date format,2025-08-12,12-Aug-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+455,Repayment_History,1391,Amount_Paid,Missing value,51073.01,(blank),Blanks distort averages and totals and can break calculations.
+456,Repayment_History,1400,Due_Date,Inconsistent date format,2025-10-20,20-Oct-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+457,Repayment_History,1400,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+458,Repayment_History,1413,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+459,Repayment_History,1416,Due_Date,Inconsistent date format,2024-07-28,28-Jul-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+460,Repayment_History,1423,Payment_Date,Inconsistent date format,2023-08-07,07/08/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+461,Repayment_History,1440,Payment_Date,Inconsistent date format,2025-10-07,07/10/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+462,Repayment_History,1449,Due_Date,Inconsistent date format,2024-07-20,20/07/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+463,Repayment_History,1456,Due_Date,Inconsistent date format,2024-09-06,2024/09/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+464,Repayment_History,1471,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+465,Repayment_History,1478,Payment_Date,Inconsistent date format,2025-12-28,2025/12/28,"Text dates are not real dates, so sorting, trends and overdue days fail."
+466,Repayment_History,1482,Due_Date,Inconsistent date format,2023-02-07,2023/02/07,"Text dates are not real dates, so sorting, trends and overdue days fail."
+467,Repayment_History,1483,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+468,Repayment_History,1496,Payment_Date,Inconsistent date format,2025-01-04,04/01/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+469,Repayment_History,1501,Due_Date,Inconsistent date format,2025-09-04,04/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+470,Repayment_History,1512,Amount_Paid,Unusual value,1872.63,11082.64,"Impossible or extreme values distort totals, averages and risk flags."
+471,Repayment_History,1515,Due_Date,Inconsistent date format,2023-10-05,05-Oct-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+472,Repayment_History,1523,Due_Date,Inconsistent date format,2024-10-25,2024/10/25,"Text dates are not real dates, so sorting, trends and overdue days fail."
+473,Repayment_History,1523,Payment_Date,Inconsistent date format,2024-10-27,27/10/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+474,Repayment_History,1527,Payment_Date,Inconsistent date format,2023-06-21,21/06/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+475,Repayment_History,1529,Payment_Date,Inconsistent date format,2024-01-28,28/01/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+476,Repayment_History,1539,Due_Date,Inconsistent date format,2022-12-20,20/12/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+477,Repayment_History,1541,Payment_Date,Inconsistent date format,2023-04-19,2023/04/19,"Text dates are not real dates, so sorting, trends and overdue days fail."
+478,Repayment_History,1542,Payment_Date,Inconsistent date format,2023-05-25,2023/05/25,"Text dates are not real dates, so sorting, trends and overdue days fail."
+479,Repayment_History,1549,Due_Date,Inconsistent date format,2023-07-03,03-Jul-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+480,Repayment_History,1551,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+481,Repayment_History,1554,Due_Date,Inconsistent date format,2025-04-03,2025/04/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+482,Repayment_History,1556,Due_Date,Inconsistent date format,2025-09-03,2025/09/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+483,Repayment_History,1567,Payment_Date,Inconsistent date format,2025-05-19,19-May-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+484,Repayment_History,1568,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+485,Repayment_History,1580,Payment_Date,Inconsistent date format,2025-12-31,31/12/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+486,Repayment_History,1632,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+487,Repayment_History,1648,Payment_Date,Inconsistent date format,2024-07-23,2024/07/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+488,Repayment_History,1661,Due_Date,Inconsistent date format,2024-11-19,2024/11/19,"Text dates are not real dates, so sorting, trends and overdue days fail."
+489,Repayment_History,1665,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+490,Repayment_History,1667,Due_Date,Inconsistent date format,2023-07-23,23-Jul-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+491,Repayment_History,1668,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+492,Repayment_History,1671,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+493,Repayment_History,1674,Payment_Date,Inconsistent date format,2025-07-27,27/07/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+494,Repayment_History,1678,Payment_Date,Inconsistent date format,2022-11-23,2022/11/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+495,Repayment_History,1682,Due_Date,Inconsistent date format,2023-10-24,24/10/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+496,Repayment_History,1688,Amount_Due,Unusual value,18395.04,-5000,"Impossible or extreme values distort totals, averages and risk flags."
+497,Repayment_History,1693,Due_Date,Inconsistent date format,2025-06-24,2025/06/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+498,Repayment_History,1712,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+499,Repayment_History,1725,Payment_Date,Inconsistent date format,2023-01-08,08/01/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+500,Repayment_History,1731,Due_Date,Inconsistent date format,2024-08-03,2024/08/03,"Text dates are not real dates, so sorting, trends and overdue days fail."
+501,Repayment_History,1753,Due_Date,Inconsistent date format,2025-04-24,24-Apr-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+502,Repayment_History,1779,Payment_Date,Inconsistent date format,2023-10-28,28/10/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+503,Repayment_History,1780,Payment_Status,Inconsistent label,Partially Paid,'PARTIAL',One category is counted as several groups in pivots and Power BI.
+504,Repayment_History,1782,Due_Date,Inconsistent date format,2024-05-30,2024/05/30,"Text dates are not real dates, so sorting, trends and overdue days fail."
+505,Repayment_History,1784,Payment_Date,Inconsistent date format,2024-08-31,2024/08/31,"Text dates are not real dates, so sorting, trends and overdue days fail."
+506,Repayment_History,1790,Payment_Date,Inconsistent date format,2025-12-31,2025/12/31,"Text dates are not real dates, so sorting, trends and overdue days fail."
+507,Repayment_History,1800,Due_Date,Inconsistent date format,2024-07-23,2024/07/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+508,Repayment_History,1802,Payment_Date,Inconsistent date format,2025-06-27,27/06/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+509,Repayment_History,1805,Payment_Date,Inconsistent date format,2025-10-26,2025/10/26,"Text dates are not real dates, so sorting, trends and overdue days fail."
+510,Repayment_History,1812,Payment_Date,Inconsistent date format,2024-04-10,10-Apr-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+511,Repayment_History,1812,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+512,Repayment_History,1813,Due_Date,Inconsistent date format,2024-06-07,07-Jun-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+513,Repayment_History,1815,Payment_Date,Inconsistent date format,2024-09-07,07/09/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+514,Repayment_History,1848,Payment_Date,Inconsistent date format,2024-09-24,24-Sep-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+515,Repayment_History,1855,Payment_Date,Inconsistent date format,2023-11-23,2023/11/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+516,Repayment_History,1857,Payment_Date,Inconsistent date format,2024-01-02,2024/01/02,"Text dates are not real dates, so sorting, trends and overdue days fail."
+517,Repayment_History,1858,Payment_Date,Inconsistent date format,2024-11-01,2024/11/01,"Text dates are not real dates, so sorting, trends and overdue days fail."
+518,Repayment_History,1874,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+519,Repayment_History,1886,Due_Date,Inconsistent date format,2024-11-02,2024/11/02,"Text dates are not real dates, so sorting, trends and overdue days fail."
+520,Repayment_History,1889,Due_Date,Inconsistent date format,2024-07-25,25-Jul-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+521,Repayment_History,1890,Payment_Date,Inconsistent date format,2024-11-09,09-Nov-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+522,Repayment_History,1892,Payment_Date,Inconsistent date format,2025-03-01,2025/03/01,"Text dates are not real dates, so sorting, trends and overdue days fail."
+523,Repayment_History,1904,Payment_Date,Inconsistent date format,2024-09-06,06-Sep-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+524,Repayment_History,1916,Due_Date,Inconsistent date format,2024-04-20,20/04/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+525,Repayment_History,1922,Due_Date,Inconsistent date format,2025-07-20,20-Jul-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+526,Repayment_History,1926,Due_Date,Inconsistent date format,2022-07-11,2022/07/11,"Text dates are not real dates, so sorting, trends and overdue days fail."
+527,Repayment_History,1940,Payment_Date,Inconsistent date format,2025-09-01,01/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+528,Repayment_History,1949,Payment_Date,Inconsistent date format,2025-03-21,21/03/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+529,Repayment_History,1954,Due_Date,Inconsistent date format,2022-12-26,26-Dec-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+530,Repayment_History,1971,Due_Date,Inconsistent date format,2025-09-03,03/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+531,Repayment_History,1985,Payment_Date,Inconsistent date format,2025-10-26,26/10/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+532,Repayment_History,2011,Due_Date,Inconsistent date format,2025-08-23,23/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+533,Repayment_History,2013,Due_Date,Inconsistent date format,2025-11-02,02-Nov-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+534,Repayment_History,2032,Amount_Paid,Unusual value,15226.2,40264.92,"Impossible or extreme values distort totals, averages and risk flags."
+535,Repayment_History,2055,Due_Date,Inconsistent date format,2024-09-14,14/09/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+536,Repayment_History,2060,Payment_Date,Inconsistent date format,2025-11-19,2025/11/19,"Text dates are not real dates, so sorting, trends and overdue days fail."
+537,Repayment_History,2066,Due_Date,Inconsistent date format,2024-12-18,2024/12/18,"Text dates are not real dates, so sorting, trends and overdue days fail."
+538,Repayment_History,2075,Payment_Date,Inconsistent date format,2025-09-05,05/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+539,Repayment_History,2079,Due_Date,Inconsistent date format,2025-08-15,2025/08/15,"Text dates are not real dates, so sorting, trends and overdue days fail."
+540,Repayment_History,2097,Due_Date,Inconsistent date format,2025-02-26,2025/02/26,"Text dates are not real dates, so sorting, trends and overdue days fail."
+541,Repayment_History,2108,Payment_Date,Inconsistent date format,2022-06-21,2022/06/21,"Text dates are not real dates, so sorting, trends and overdue days fail."
+542,Repayment_History,2115,Due_Date,Inconsistent date format,2024-12-16,2024/12/16,"Text dates are not real dates, so sorting, trends and overdue days fail."
+543,Repayment_History,2123,Due_Date,Inconsistent date format,2025-06-10,2025/06/10,"Text dates are not real dates, so sorting, trends and overdue days fail."
+544,Repayment_History,2129,Payment_Date,Inconsistent date format,2024-01-18,18/01/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+545,Repayment_History,2131,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+546,Repayment_History,2132,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+547,Repayment_History,2141,Due_Date,Inconsistent date format,2022-11-14,14/11/2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+548,Repayment_History,2152,Amount_Paid,Missing value,0.0,(blank),Blanks distort averages and totals and can break calculations.
+549,Repayment_History,2161,Payment_Date,Inconsistent date format,2025-08-21,21/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+550,Repayment_History,2173,Due_Date,Inconsistent date format,2024-09-13,13/09/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+551,Repayment_History,2187,Payment_Date,Inconsistent date format,2023-06-18,2023/06/18,"Text dates are not real dates, so sorting, trends and overdue days fail."
+552,Repayment_History,2203,Amount_Paid,Missing value,51731.48,(blank),Blanks distort averages and totals and can break calculations.
+553,Repayment_History,2209,Amount_Paid,Missing value,51731.48,(blank),Blanks distort averages and totals and can break calculations.
+554,Repayment_History,2209,Due_Date,Inconsistent date format,2024-04-16,2024/04/16,"Text dates are not real dates, so sorting, trends and overdue days fail."
+555,Repayment_History,2213,Due_Date,Inconsistent date format,2025-06-16,16-Jun-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+556,Repayment_History,2232,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+557,Repayment_History,2237,Due_Date,Inconsistent date format,2024-03-19,19-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+558,Repayment_History,2241,Due_Date,Inconsistent date format,2025-01-19,19/01/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+559,Repayment_History,2250,Due_Date,Inconsistent date format,2024-11-05,05/11/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+560,Repayment_History,2251,Payment_Date,Inconsistent date format,2024-12-09,2024/12/09,"Text dates are not real dates, so sorting, trends and overdue days fail."
+561,Repayment_History,2251,Payment_Status,Inconsistent label,Partially Paid,'Part Paid',One category is counted as several groups in pivots and Power BI.
+562,Repayment_History,2252,Payment_Date,Inconsistent date format,2025-02-05,05/02/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+563,Repayment_History,2257,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+564,Repayment_History,2264,Amount_Paid,Missing value,20538.79,(blank),Blanks distort averages and totals and can break calculations.
+565,Repayment_History,2265,Due_Date,Inconsistent date format,2023-10-15,15-Oct-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+566,Repayment_History,2270,Payment_Date,Inconsistent date format,2025-02-18,18/02/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+567,Repayment_History,2273,Payment_Date,Inconsistent date format,2025-09-18,18-Sep-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+568,Repayment_History,2288,Due_Date,Inconsistent date format,2024-09-10,10/09/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+569,Repayment_History,2288,Payment_Date,Inconsistent date format,2024-09-11,11/09/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+570,Repayment_History,2300,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+571,Repayment_History,2302,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+572,Repayment_History,2307,Payment_Date,Inconsistent date format,2025-03-17,2025/03/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+573,Repayment_History,2308,Due_Date,Inconsistent date format,2025-04-25,25/04/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+574,Repayment_History,2311,Payment_Date,Inconsistent date format,2023-12-17,2023/12/17,"Text dates are not real dates, so sorting, trends and overdue days fail."
+575,Repayment_History,2316,Payment_Date,Missing value,2025-05-05,(blank),Blanks distort averages and totals and can break calculations.
+576,Repayment_History,2321,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+577,Repayment_History,2348,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+578,Repayment_History,2362,Due_Date,Inconsistent date format,2024-03-04,04/03/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+579,Repayment_History,2364,Due_Date,Inconsistent date format,2024-06-04,2024/06/04,"Text dates are not real dates, so sorting, trends and overdue days fail."
+580,Repayment_History,2372,Payment_Date,Inconsistent date format,2024-06-23,23/06/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+581,Repayment_History,2373,Payment_Date,Inconsistent date format,2024-09-26,26/09/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+582,Repayment_History,2375,Payment_Date,Inconsistent date format,2025-11-20,20/11/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+583,Repayment_History,2392,Payment_Date,Inconsistent date format,2023-09-01,01-Sep-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+584,Repayment_History,2395,Payment_Date,Inconsistent date format,2024-04-03,03/04/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+585,Repayment_History,2401,Due_Date,Inconsistent date format,2025-06-15,15-Jun-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+586,Repayment_History,2403,Payment_Date,Inconsistent date format,2023-08-28,28-Aug-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+587,Repayment_History,2404,Payment_Date,Inconsistent date format,2023-09-03,03/09/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+588,Repayment_History,2419,Payment_Date,Inconsistent date format,2024-06-06,2024/06/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+589,Repayment_History,2420,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+590,Repayment_History,2445,Payment_Date,Inconsistent date format,2025-12-26,26-Dec-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+591,Repayment_History,2450,Payment_Date,Missing value,2023-03-09,(blank),Blanks distort averages and totals and can break calculations.
+592,Repayment_History,2456,Due_Date,Inconsistent date format,2025-07-03,03/07/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+593,Repayment_History,2459,Payment_Date,Inconsistent date format,2025-10-05,2025/10/05,"Text dates are not real dates, so sorting, trends and overdue days fail."
+594,Repayment_History,2461,Due_Date,Inconsistent date format,2023-02-25,25/02/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+595,Repayment_History,2468,Due_Date,Inconsistent date format,2025-08-25,25/08/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+596,Repayment_History,2469,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+597,Repayment_History,2470,Payment_Date,Missing value,2024-10-18,(blank),Blanks distort averages and totals and can break calculations.
+598,Repayment_History,2479,Due_Date,Inconsistent date format,2024-05-30,30-May-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+599,Repayment_History,2484,Payment_Date,Inconsistent date format,2025-07-04,04-Jul-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+600,Repayment_History,2487,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+601,Repayment_History,2500,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+602,Repayment_History,2507,Payment_Date,Inconsistent date format,2025-04-09,09/04/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+603,Repayment_History,2517,Due_Date,Inconsistent date format,2023-10-21,21-Oct-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+604,Repayment_History,2520,Payment_Date,Inconsistent date format,2024-07-22,22-Jul-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+605,Repayment_History,2533,Due_Date,Inconsistent date format,2025-12-15,15-Dec-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+606,Repayment_History,2548,Due_Date,Inconsistent date format,2024-08-08,08-Aug-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+607,Repayment_History,2561,Due_Date,Inconsistent date format,2024-05-12,12/05/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+608,Repayment_History,2562,Due_Date,Inconsistent date format,2024-06-12,2024/06/12,"Text dates are not real dates, so sorting, trends and overdue days fail."
+609,Repayment_History,2583,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+610,Repayment_History,2585,Due_Date,Inconsistent date format,2025-05-20,20-May-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+611,Repayment_History,2598,Due_Date,Inconsistent date format,2025-12-21,2025/12/21,"Text dates are not real dates, so sorting, trends and overdue days fail."
+612,Repayment_History,2608,Due_Date,Inconsistent date format,2024-10-23,23/10/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+613,Repayment_History,2609,Due_Date,Inconsistent date format,2024-11-23,23-Nov-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+614,Repayment_History,2611,Due_Date,Inconsistent date format,2025-02-23,2025/02/23,"Text dates are not real dates, so sorting, trends and overdue days fail."
+615,Repayment_History,2619,Amount_Paid,Unusual value,2234.82,3547.27,"Impossible or extreme values distort totals, averages and risk flags."
+616,Repayment_History,2620,Payment_Date,Inconsistent date format,2023-11-13,13/11/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+617,Repayment_History,2624,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+618,Repayment_History,2631,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+619,Repayment_History,2646,Due_Date,Inconsistent date format,2024-04-13,2024/04/13,"Text dates are not real dates, so sorting, trends and overdue days fail."
+620,Repayment_History,2654,Due_Date,Inconsistent date format,2025-12-13,2025/12/13,"Text dates are not real dates, so sorting, trends and overdue days fail."
+621,Repayment_History,2665,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+622,Repayment_History,2669,Payment_Date,Inconsistent date format,2024-06-22,2024/06/22,"Text dates are not real dates, so sorting, trends and overdue days fail."
+623,Repayment_History,2671,Payment_Date,Inconsistent date format,2024-12-24,2024/12/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+624,Repayment_History,2694,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+625,Repayment_History,2702,Payment_Date,Inconsistent date format,2023-10-04,2023/10/04,"Text dates are not real dates, so sorting, trends and overdue days fail."
+626,Repayment_History,2709,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+627,Repayment_History,2710,Due_Date,Inconsistent date format,2024-12-12,2024/12/12,"Text dates are not real dates, so sorting, trends and overdue days fail."
+628,Repayment_History,2713,Due_Date,Inconsistent date format,2025-06-12,2025/06/12,"Text dates are not real dates, so sorting, trends and overdue days fail."
+629,Repayment_History,2713,Payment_Date,Inconsistent date format,2025-06-10,2025/06/10,"Text dates are not real dates, so sorting, trends and overdue days fail."
+630,Repayment_History,2715,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+631,Repayment_History,2718,Payment_Date,Inconsistent date format,2025-10-04,2025/10/04,"Text dates are not real dates, so sorting, trends and overdue days fail."
+632,Repayment_History,2720,Payment_Status,Inconsistent label,Overdue,'Over due',One category is counted as several groups in pivots and Power BI.
+633,Repayment_History,2725,Due_Date,Inconsistent date format,2025-09-10,10/09/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+634,Repayment_History,2731,Payment_Date,Inconsistent date format,2024-03-17,17/03/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+635,Repayment_History,2738,Due_Date,Inconsistent date format,2024-03-28,28-Mar-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+636,Repayment_History,2740,Payment_Date,Inconsistent date format,2024-06-29,2024/06/29,"Text dates are not real dates, so sorting, trends and overdue days fail."
+637,Repayment_History,2746,Payment_Status,Inconsistent label,Overdue,'Over due',One category is counted as several groups in pivots and Power BI.
+638,Repayment_History,2749,Payment_Date,Inconsistent date format,2023-08-04,04/08/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+639,Repayment_History,2752,Amount_Due,Unusual value,11842.9,0,"Impossible or extreme values distort totals, averages and risk flags."
+640,Repayment_History,2753,Payment_Date,Missing value,2025-07-02,(blank),Blanks distort averages and totals and can break calculations.
+641,Repayment_History,2755,Due_Date,Inconsistent date format,2025-11-30,30/11/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+642,Repayment_History,2762,Payment_Date,Inconsistent date format,2023-11-01,01/11/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+643,Repayment_History,2767,Payment_Date,Inconsistent date format,2025-03-21,2025/03/21,"Text dates are not real dates, so sorting, trends and overdue days fail."
+644,Repayment_History,2773,Payment_Status,Inconsistent label,Paid,'PAID',One category is counted as several groups in pivots and Power BI.
+645,Repayment_History,2776,Payment_Date,Inconsistent date format,2025-06-12,2025/06/12,"Text dates are not real dates, so sorting, trends and overdue days fail."
+646,Repayment_History,2787,Payment_Date,Inconsistent date format,2022-07-22,22-Jul-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+647,Repayment_History,2792,Due_Date,Inconsistent date format,2025-02-01,2025/02/01,"Text dates are not real dates, so sorting, trends and overdue days fail."
+648,Repayment_History,2819,Due_Date,Inconsistent date format,2024-01-10,10-Jan-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+649,Repayment_History,2831,Due_Date,Inconsistent date format,2024-09-23,23-Sep-2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+650,Repayment_History,2831,Payment_Date,Inconsistent date format,2024-09-26,2024/09/26,"Text dates are not real dates, so sorting, trends and overdue days fail."
+651,Repayment_History,2849,Payment_Status,Inconsistent label,Paid,'paid',One category is counted as several groups in pivots and Power BI.
+652,Repayment_History,2864,Due_Date,Inconsistent date format,2023-12-15,2023/12/15,"Text dates are not real dates, so sorting, trends and overdue days fail."
+653,Repayment_History,2873,Payment_Date,Inconsistent date format,2022-11-09,09-Nov-2022,"Text dates are not real dates, so sorting, trends and overdue days fail."
+654,Repayment_History,2875,Payment_Date,Inconsistent date format,2023-08-04,04-Aug-2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+655,Repayment_History,2902,Payment_Date,Inconsistent date format,2025-11-24,2025/11/24,"Text dates are not real dates, so sorting, trends and overdue days fail."
+656,Repayment_History,2915,Payment_Date,Inconsistent date format,2024-01-11,2024/01/11,"Text dates are not real dates, so sorting, trends and overdue days fail."
+657,Repayment_History,2927,Due_Date,Inconsistent date format,2023-11-12,12/11/2023,"Text dates are not real dates, so sorting, trends and overdue days fail."
+658,Repayment_History,2936,Payment_Date,Inconsistent date format,2025-09-09,09-Sep-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+659,Repayment_History,2947,Due_Date,Inconsistent date format,2024-04-10,10/04/2024,"Text dates are not real dates, so sorting, trends and overdue days fail."
+660,Repayment_History,2954,Due_Date,Inconsistent date format,2025-11-10,10-Nov-2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+661,Repayment_History,2963,Due_Date,Inconsistent date format,2025-12-23,23/12/2025,"Text dates are not real dates, so sorting, trends and overdue days fail."
+662,Repayment_History,2967,Due_Date,Inconsistent date format,2025-06-16,2025/06/16,"Text dates are not real dates, so sorting, trends and overdue days fail."
+663,Repayment_History,2969,Payment_Status,Inconsistent label,Overdue,'OVERDUE',One category is counted as several groups in pivots and Power BI.
+664,Repayment_History,2990,Due_Date,Inconsistent date format,2024-03-06,2024/03/06,"Text dates are not real dates, so sorting, trends and overdue days fail."
+665,Repayment_History,2997,Amount_Paid,Unusual value,3224.79,6968.69,"Impossible or extreme values distort totals, averages and risk flags."
